@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "run-expo-web-clean",
+			"type": "shell",
+			"command": "npx expo start --web --clear --port 8087",
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}
